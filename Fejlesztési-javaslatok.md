@@ -1,5 +1,5 @@
 1. Az ismert barkochbatörténetek ne tűnjenek el, hanem csak szürküljenek ki vagy valami ilyesmi. Indoklás: vannak történetek, amiket szeretek, és az érdekel, hogy azt ismerik-e már. Jobb lenne, ha látnám, hogy igen, ezt már ismerik, mint az. hogy végig kell nézni a listát, keresve, hogy esetleg bent van-e még (nem tudom a sorszámokat fejből).
-* 1. És akkor lehetne egy olyan doboz is az “Akik ismerik” felett, hogy “Akik a fentiek közül ismerik”. Ez csak akkor jó, ha esetleg valaki ismeri, és nincs beírva, mert akkor a hiányzó nevet be lehet írni ide könnyen. (Az “Akik ismerik”-ben nehezebb átlátni, hogy kik is vannak már beírva és kik nincsenek.)
+* És akkor lehetne egy olyan doboz is az “Akik ismerik” felett, hogy “Akik a fentiek közül ismerik”. Ez csak akkor jó, ha esetleg valaki ismeri, és nincs beírva, mert akkor a hiányzó nevet be lehet írni ide könnyen. (Az “Akik ismerik”-ben nehezebb átlátni, hogy kik is vannak már beírva és kik nincsenek.)
 
 2. Főleg mobilon sokáig tart a betöltés, ezen lehetne gyorsítani.
 ___Megj. (Laci): Ezen dolgozom, egész biztató eredményeim vannak___
