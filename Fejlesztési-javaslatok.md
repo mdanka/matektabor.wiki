@@ -3,7 +3,8 @@
 * És akkor lehetne egy olyan doboz is az “Akik ismerik” felett, hogy “Akik a fentiek közül ismerik”. Ez csak akkor jó, ha esetleg valaki ismeri, és nincs beírva, mert akkor a hiányzó nevet be lehet írni ide könnyen. (Az “Akik ismerik”-ben nehezebb átlátni, hogy kik is vannak már beírva és kik nincsenek.)
 
 2. Főleg mobilon sokáig tart a betöltés, ezen lehetne gyorsítani.
-___Megj. (Laci): Ezen dolgozom, egész biztató eredményeim vannak___
+
+_Megj. (Laci): Ezen dolgozom, egész biztató eredményeim vannak_
 
 3. Az adatbázisban össze kell kötni a személyeket a tábori csoportokkal. Egyelőre a tábori csoport a személyek mellett az csak egy string, mert korábban nem volt olyan entitás, hogy tábori csoport. (Ez egyáltalán nem látványos, de meg kéne csinálni. Nem vészesen nehéz.)
 
