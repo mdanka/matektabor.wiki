@@ -6,4 +6,4 @@
 
 3. A neveket tartalmazó szövegdoboz átnyúlik az alatta lévő részbe, ha túl sok nevet írunk be, és ilyenkor a story-details panel mögött van. Az lenne a jó, ha “lejjebb tolná” az alatta lévő részt. 
 
-    _Megj. (Laci): Ezt most én állítottam ilyenre (overflow visible), mert különben meg az oldal teteje tűnne el (ha overflow hidden), az sokkal rosszabb.
+    _Megj. (Laci): Ezt most én állítottam ilyenre (overflow visible), mert különben meg az oldal teteje tűnne el (ha overflow hidden), az sokkal rosszabb._
